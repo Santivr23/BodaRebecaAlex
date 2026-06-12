@@ -1,6 +1,25 @@
 
 
+.flipTimebox {
+  width: 100%;
+  margin: 40px auto 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: visible;
+}
+
+.flipTimebox .flip-clock-wrapper {
+  transform-origin: center top;
+  overflow: visible;
+}
+
 @media screen and (max-width: 767px) {
+  .flipTimebox {
+  }
+  .flipTimebox .flip-clock-wrapper {
+    transform: scale(0.92);
+  }
   .flipTimebox .flip-clock-wrapper ul {
     height: 50px;
     line-height: 50px;
@@ -49,6 +68,9 @@
   }
 }
 @media screen and (max-width: 568px) {
+  .flipTimebox .flip-clock-wrapper {
+    transform: scale(0.84);
+  }
   .flipTimebox .flip-clock-wrapper ul {
     margin: 2px;
   }
@@ -77,6 +99,12 @@
   }
 }
 @media screen and (max-width: 480px) {
+  .flipTimebox {
+    margin: 34px auto 28px;
+  }
+  .flipTimebox .flip-clock-wrapper {
+    transform: scale(0.76);
+  }
   .flipTimemodulesboxes {
     padding: 0;
   }
@@ -113,11 +141,14 @@
   .flipTimebox .flip-clock-dot {
     margin-left: -10px;
   }
-  .flipTimebox {
-    margin: 50px 0 100px 20px;
-  }
 }
 @media screen and (max-width: 360px) {
+  .flipTimebox {
+    margin: 20px auto 24px;
+  }
+  .flipTimebox .flip-clock-wrapper {
+    transform: scale(0.68);
+  }
   .flipTimebox .flip-clock-divider .flip-clock-label {
     font-size: 1em;
     width: 3px;
@@ -147,11 +178,14 @@
   .flipTimebox .flip-clock-dot {
     margin-left: -16px;
   }
-  .flipTimebox {
-    margin: 50px 0 100px 20px;
-  }
 }
 @media screen and (max-width: 320px) {
+  .flipTimebox {
+    margin: 28px auto 22px;
+  }
+  .flipTimebox .flip-clock-wrapper {
+    transform: scale(0.62);
+  }
   .flipTimebox .flip-clock-wrapper {
     padding-left: 5px;
   }
@@ -180,7 +214,7 @@
 }
 
 .flip-clock-wrapper {
-  margin: 4em !important;
+  margin: 0 !important;
 }
 
 .flip-clock-divider .flip-clock-label {
